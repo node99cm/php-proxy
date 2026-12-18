@@ -158,4 +158,4 @@ Issues and pull requests are welcome. Include reproduction steps and avoid posti
 
 ## License
 
-No license has been specified yet. The repository owner should choose a license and add a `LICENSE` file before distributing the project as open source.
+
